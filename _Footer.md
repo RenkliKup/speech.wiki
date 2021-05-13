@@ -107,7 +107,10 @@ Model
 ***
 
  self.lstm = nn.LSTM(embedding_dim, hidden_dim, batch_first=True)
-        self.model = nn.Sequential(nn.Linear(hidden_dim, 128),
+
+
+
+ self.model = nn.Sequential(nn.Linear(hidden_dim, 128),
                               nn.ReLU(),
                               nn.Linear(128,256),
                               nn.ReLU(),
