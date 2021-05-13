@@ -102,6 +102,10 @@ Optimizer > Adam
 
 Learning Rate > 0.001
 
+embedding_dim>128
+
+hidden_dim>1024
+
 Model
 
 ***
