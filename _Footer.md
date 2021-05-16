@@ -122,3 +122,47 @@ Model
                               nn.ReLU(),
                               nn.Linear(512,30),)
                               
+4.Test
+***
+Test Loss > 1.5967253087953641
+
+Test Accuracy > 0.6918661594390869
+
+Train Loss > 0.26638371407821887
+
+Train Accuracy > 0.9203968644142151
+
+Bacth Size > 64
+
+Kaggle score > 0.51809
+
+Optimizer > Adam
+
+Learning Rate > 0.001
+
+embedding_dim>128
+
+hidden_dim>1024
+
+Model
+
+***
+
+ self.lstm = nn.LSTM(embedding_dim, hidden_dim, batch_first=True)
+
+
+
+self.model = nn.Sequential(nn.Linear(hidden_dim, 512), 
+
+                                   nn.ReLU(), 
+
+                                   nn.Linear(512,256), 
+
+                                   nn.ReLU(), 
+
+                                   nn.Linear(256,128), 
+
+                                   nn.ReLU(), 
+
+                                   nn.Linear(128,30),)
+    
