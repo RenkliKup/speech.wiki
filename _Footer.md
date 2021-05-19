@@ -253,4 +253,50 @@ self.model = nn.Sequential(nn.Linear(hidden_dim, 512),
                                    nn.ReLU(), 
 
                                    nn.Linear(128,30),)
+
+
+7.Test
+***
+Test Loss > 3.4016012701456546
+
+Test Accuracy > 0.03356684371829033
+
+Train Loss > 3.4011603823538357
+
+Train Accuracy > 0.03423541039228439
+
+Bacth Size > 64
+
+Kaggle score > none
+
+Optimizer > SGD
+
+Learning Rate > 0.001
+
+embedding_dim>128
+
+hidden_dim>1024
+
+Model
+
+***
+
+ self.lstm = nn.LSTM(embedding_dim, hidden_dim, batch_first=True)
+
+
+
+self.model = nn.Sequential(nn.Linear(hidden_dim, 512), 
+
+                                   nn.ReLU(), 
+
+                                   nn.Linear(512,256), 
+
+                                   nn.ReLU(), 
+
+                                   nn.Linear(256,128), 
+
+                                   nn.ReLU(), 
+
+                                   nn.Linear(128,30),)
+                
                 
